@@ -1,7 +1,6 @@
 # TRUST-X: An Integrated Trustworthiness Evaluation Framework for Transformer-Based Multilingual Code-Mixed Hate and Offensive Speech Detection
 
-** Deep Learning Project** 
-
+LIVE APP -- https://xtrust-hate-speech-detection.streamlit.app/
 ---
 
 ## 1. Research Question & Objective
