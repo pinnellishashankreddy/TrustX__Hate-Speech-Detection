@@ -1,0 +1,20 @@
+# TRUST-X Environment Specification
+# Generated on: 2026-09-15
+# OS: Windows (x86_64)
+# Hardware: CPU Only (CUDA is unavailable, no NVIDIA GPU detected)
+# Recommended interpreter: Python 3.11 or 3.12
+
+streamlit>=1.39.0,<2.0
+torch>=2.2.0,<3.0
+transformers>=4.45.0,<6.0
+scikit-learn>=1.4.0,<2.0
+matplotlib>=3.8.0,<4.0
+seaborn>=0.13.0,<1.0
+shap>=0.46.0,<1.0
+pandas>=2.2.0,<3.0
+numpy>=1.26.0,<3.0
+openpyxl>=3.1.0,<4.0
+scipy>=1.11.0,<2.0
+tqdm>=4.66.0,<5.0
+pyyaml>=6.0.0,<7.0
+sentencepiece>=0.2.0,<1.0
